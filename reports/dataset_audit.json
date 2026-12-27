@@ -1,0 +1,20 @@
+{
+  "dataset_root": "/Users/kishore/Documents/ChatGPT/brain tumour detection/dataset",
+  "counts": {
+    "Testing/Glioma": 400,
+    "Testing/Meningioma": 400,
+    "Testing/No Tumour": 400,
+    "Testing/Pituitary": 400,
+    "Training/Glioma": 1400,
+    "Training/Meningioma": 1400,
+    "Training/No Tumour": 1400,
+    "Training/Pituitary": 1400
+  },
+  "total_images": 7200,
+  "unique_valid_images": 7013,
+  "duplicate_groups": 153,
+  "duplicate_extra_files": 187,
+  "duplicates_crossing_training_testing": [],
+  "corrupt_images": [],
+  "missing_class_directories": []
+}

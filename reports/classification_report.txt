@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+      Glioma       0.91      0.62      0.74       386
+  Meningioma       0.80      0.70      0.75       398
+   Pituitary       0.76      0.99      0.86       400
+   No Tumour       0.88      0.99      0.94       400
+
+    accuracy                           0.83      1584
+   macro avg       0.84      0.83      0.82      1584
+weighted avg       0.84      0.83      0.82      1584

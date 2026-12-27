@@ -1,0 +1,18 @@
+{
+  "raw_training_images": 5600,
+  "unique_training_images": 5429,
+  "duplicates_removed_from_training": 171,
+  "raw_testing_images": 1600,
+  "unique_testing_images": 1584,
+  "duplicates_removed_from_testing": 16,
+  "training_images": 4343,
+  "validation_images": 1086,
+  "class_distribution_unique_training": {
+    "Glioma": 1400,
+    "Meningioma": 1386,
+    "Pituitary": 1362,
+    "No Tumour": 1281
+  },
+  "cross_split_exact_duplicates": 0,
+  "seed": 42
+}
